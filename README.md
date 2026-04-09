@@ -24,7 +24,7 @@ I'm pursuing a Bachelor's in **Data Science & Applications** at IIT Madras. I fo
 
 **Highlights:**
 
-- Built an **IIT Madras BS Chat Bot** serving 500+ students
+- Built an **IIT Madras BS Chat Bot** 
 - Active contributor on Kaggle and HuggingFace
 - Published AI/ML models and datasets
 
