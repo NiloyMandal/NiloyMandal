@@ -1,6 +1,8 @@
-# Hi, I'm Niloy Mondal 👋
-
-**Data Science Student at IIT Madras | Full Stack Developer | AI/ML Enthusiast**
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&pause=1000&color=20BEFF&center=true&vCenter=true&width=600&lines=Hi,+I'm+Niloy+Mondal+👋;Data+Science+Student;Full+Stack+Developer;AI%2FML+Enthusiast" alt="Typing SVG" />
+  </a>
+</div>
 
 > Building intelligent solutions that make a difference. Open to collaborations and opportunities.
 
@@ -24,7 +26,7 @@ I'm pursuing a Bachelor's in **Data Science & Applications** at IIT Madras. I fo
 
 **Highlights:**
 
-- Built an **IIT Madras BS Chat Bot** 
+- Built an **IIT Madras BS Chat Bot**
 - Active contributor on Kaggle and HuggingFace
 - Published AI/ML models and datasets
 
@@ -32,11 +34,11 @@ I'm pursuing a Bachelor's in **Data Science & Applications** at IIT Madras. I fo
 
 ## Tech Stack
 
-**Languages:** Python • JavaScript • HTML • CSS
+<div align="center">
+  
+  [![My Skills](https://skillicons.dev/icons?i=py,js,html,css,react,docker,aws,pytorch,tensorflow,flask,git,vscode)](https://skillicons.dev)
 
-**Frameworks & Tools:** Flask • Git • VS Code
-
-**Currently Learning:** TensorFlow • PyTorch • React • Docker • AWS
+</div>
 
 ---
 
@@ -50,6 +52,18 @@ AI-powered chatbot serving 500+ IIT Madras students with course information and 
 
 Custom analytics solution for tracking and visualizing web application metrics.
 
+### 🏠 [Bangalore House Price Prediction](https://github.com/NiloyMandal/Bangalore_House_Price_Prediction)
+
+Machine learning model to predict real estate prices in Bangalore based on various property features.
+
+### 🏨 [Hotel Booking Cancellation Prediction](https://github.com/NiloyMandal/Hotel-Booking-Cancellation-Prediction)
+
+Predictive model for analyzing and forecasting hotel booking cancellations.
+
+### 🛠️ [Software Engineering Project (Jan 2026)](https://github.com/23f1000358/SE-Project-Jan-2026)
+
+Collaborative software engineering project developed during the Jan 2026 term.
+
 ---
 
 ## GitHub Stats
@@ -57,6 +71,7 @@ Custom analytics solution for tracking and visualizing web application metrics.
 <div align="center">
 
 [![GitHub Stats](https://github-readme-stats.vercel.app/api?username=NiloyMandal&show_icons=true&theme=dark&hide_border=true)](https://github.com/NiloyMandal)
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NiloyMandal&layout=compact&theme=dark&hide_border=true)](https://github.com/NiloyMandal)
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=NiloyMandal&theme=dark&hide_border=true)](https://github.com/NiloyMandal)
 
