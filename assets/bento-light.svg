@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 190" width="880" height="190" role="img" aria-label="Bento Focus Dashboard: Academics, Focus Areas, Snapshot">
+  <defs>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <linearGradient id="accentSky" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="accentViolet" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+    <linearGradient id="accentEmerald" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'Cascadia Code', Menlo, Consolas, monospace; }
+
+    @keyframes shimmerBar {
+      0%, 100% { opacity: 0.75; }
+      50% { opacity: 1; }
+    }
+    @keyframes eq1 {
+      0%, 100% { transform: scaleY(0.45); }
+      50% { transform: scaleY(1); }
+    }
+    @keyframes eq2 {
+      0%, 100% { transform: scaleY(1); }
+      50% { transform: scaleY(0.35); }
+    }
+    @keyframes eq3 {
+      0%, 100% { transform: scaleY(0.6); }
+      50% { transform: scaleY(0.95); }
+    }
+
+    .bar-1 { animation: shimmerBar 3.6s ease-in-out infinite 0s; }
+    .bar-2 { animation: shimmerBar 3.6s ease-in-out infinite 1.2s; }
+    .bar-3 { animation: shimmerBar 3.6s ease-in-out infinite 2.4s; }
+    .eq-a { transform-box: fill-box; transform-origin: bottom center; animation: eq1 1.1s ease-in-out infinite; }
+    .eq-b { transform-box: fill-box; transform-origin: bottom center; animation: eq2 1.1s ease-in-out infinite; }
+    .eq-c { transform-box: fill-box; transform-origin: bottom center; animation: eq3 1.1s ease-in-out infinite; }
+  </style>
+
+  <!-- Tile 1: ACADEMICS -->
+  <rect x="1" y="4" width="280" height="182" rx="14" fill="url(#cardGrad)" stroke="#CBD5E1" stroke-width="1.3"/>
+  <rect x="1" y="4" width="280" height="3.5" rx="1.75" fill="url(#accentSky)" class="bar-1"/>
+  <circle cx="26" cy="30" r="4" fill="#0284C7"/>
+  <text x="38" y="34" class="mono" font-size="11" font-weight="700" fill="#0369A1" letter-spacing="1">ACADEMICS</text>
+  <text x="22" y="68" class="sans" font-size="21" font-weight="700" fill="#0F172A">IIT Madras</text>
+  <text x="22" y="96" class="sans" font-size="13" fill="#334155">B.S. Data Science &amp; Applications</text>
+  <text x="22" y="124" class="sans" font-size="12.5" fill="#475569">Bridging ML research with</text>
+  <text x="22" y="144" class="sans" font-size="12.5" fill="#475569">shipped full-stack products.</text>
+  <rect x="22" y="158" width="128" height="18" rx="9" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="86" y="170.5" class="mono" font-size="10" fill="#0369A1" text-anchor="middle">Chennai, India</text>
+
+  <!-- Tile 2: FOCUS AREAS -->
+  <rect x="300" y="4" width="280" height="182" rx="14" fill="url(#cardGrad)" stroke="#CBD5E1" stroke-width="1.3"/>
+  <rect x="300" y="4" width="280" height="3.5" rx="1.75" fill="url(#accentViolet)" class="bar-2"/>
+  <circle cx="325" cy="30" r="4" fill="#7C3AED"/>
+  <text x="337" y="34" class="mono" font-size="11" font-weight="700" fill="#6D28D9" letter-spacing="1">FOCUS AREAS</text>
+  <!-- Animated equalizer icon -->
+  <rect x="542" y="23" width="3" height="12" rx="1.5" fill="#7C3AED" class="eq-a"/>
+  <rect x="548" y="23" width="3" height="12" rx="1.5" fill="#8B5CF6" class="eq-b"/>
+  <rect x="554" y="23" width="3" height="12" rx="1.5" fill="#6366F1" class="eq-c"/>
+
+  <text x="321" y="68" class="sans" font-size="20" font-weight="700" fill="#0F172A">Agents &amp; Real-Time Web</text>
+  <text x="321" y="98" class="sans" font-size="12.5" fill="#475569">LangGraph autonomous agents,</text>
+  <text x="321" y="120" class="sans" font-size="12.5" fill="#475569">WebSocket audio streaming,</text>
+  <text x="321" y="142" class="sans" font-size="12.5" fill="#475569">3D interactive Next.js apps.</text>
+  <rect x="321" y="158" width="150" height="18" rx="9" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="396" y="170.5" class="mono" font-size="10" fill="#6D28D9" text-anchor="middle">Active R&amp;D · 2026</text>
+
+  <!-- Tile 3: SNAPSHOT -->
+  <rect x="599" y="4" width="280" height="182" rx="14" fill="url(#cardGrad)" stroke="#CBD5E1" stroke-width="1.3"/>
+  <rect x="599" y="4" width="280" height="3.5" rx="1.75" fill="url(#accentEmerald)" class="bar-3"/>
+  <circle cx="624" cy="30" r="4" fill="#059669"/>
+  <text x="636" y="34" class="mono" font-size="11" font-weight="700" fill="#047857" letter-spacing="1">SNAPSHOT</text>
+  <text x="615" y="68" class="sans" font-size="20" font-weight="700" fill="#0F172A">Production Mindset</text>
+
+  <!-- 2x2 crisp mini-pills inside Tile 3 -->
+  <rect x="615" y="88" width="121" height="34" rx="8" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/>
+  <text x="675.5" y="109" class="sans" font-size="11" font-weight="600" fill="#047857" text-anchor="middle">2 Live Vercel Apps</text>
+
+  <rect x="744" y="88" width="121" height="34" rx="8" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="1"/>
+  <text x="804.5" y="109" class="sans" font-size="11" font-weight="600" fill="#0369A1" text-anchor="middle">14 Public Repos</text>
+
+  <rect x="615" y="132" width="121" height="34" rx="8" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1"/>
+  <text x="675.5" y="153" class="sans" font-size="11" font-weight="600" fill="#6D28D9" text-anchor="middle">Dockerized APIs</text>
+
+  <rect x="744" y="132" width="121" height="34" rx="8" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1"/>
+  <text x="804.5" y="153" class="sans" font-size="11" font-weight="600" fill="#B45309" text-anchor="middle">HF &amp; Kaggle Active</text>
+</svg>

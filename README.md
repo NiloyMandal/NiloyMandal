@@ -1,100 +1,207 @@
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&pause=1000&color=20BEFF&center=true&vCenter=true&width=600&lines=Hi,+I'm+Niloy+Mondal+👋;Data+Science+Student;Full+Stack+Developer;AI%2FML+Enthusiast" alt="Typing SVG" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img alt="Niloy Mondal — IIT Madras BS Data Science, Full-Stack Engineer, AI & Agents" src="./assets/hero-dark.svg" width="100%" />
+  </picture>
+</div>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/niloy-mondal-6a3b87343/">
+    <img src="https://img.shields.io/badge/LinkedIn-0B1120?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
   </a>
-</div>
-
-> Building intelligent solutions that make a difference. Open to collaborations and opportunities.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/niloy-mondal-6a3b87343/)
-[![GitHub](https://img.shields.io/github/followers/NiloyMandal?style=flat&logo=github)](https://github.com/NiloyMandal)
-[![HuggingFace](https://img.shields.io/badge/HuggingFace-Follow-FFD21E?style=flat&logo=huggingface&logoColor=black)](https://huggingface.co/NiloyMondal)
-[![Kaggle](https://img.shields.io/badge/Kaggle-Follow-20BEFF?style=flat&logo=kaggle)](https://www.kaggle.com/niloymandal)
-
----
-
-## About Me
-
-I'm pursuing a Bachelor's in **Data Science & Applications** at IIT Madras. I focus on building AI-powered solutions and full-stack applications that solve real-world problems.
-
-**Currently:**
-
-- 🤖 Building AI chatbots and ML models
-- 💻 Developing full-stack web applications
-- 📊 Exploring data science and analytics
-- 🌱 Learning TensorFlow, PyTorch, React, and Docker
-
-**Highlights:**
-
-- Built an **IIT Madras BS Chat Bot**
-- Active contributor on Kaggle and HuggingFace
-- Published AI/ML models and datasets
-
----
-
-## Tech Stack
+  <a href="https://huggingface.co/NiloyMondal">
+    <img src="https://img.shields.io/badge/HuggingFace-0B1120?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="HuggingFace" />
+  </a>
+  <a href="https://www.kaggle.com/niloymandal">
+    <img src="https://img.shields.io/badge/Kaggle-0B1120?style=for-the-badge&logo=kaggle&logoColor=20BEFF" alt="Kaggle" />
+  </a>
+  <a href="mailto:niloymandal0@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0B1120?style=for-the-badge&logo=gmail&logoColor=F87171" alt="Email" />
+  </a>
+  <a href="https://github.com/NiloyMandal">
+    <img src="https://img.shields.io/github/followers/NiloyMandal?label=Followers&style=for-the-badge&color=1E293B&labelColor=0B1120&logo=github&logoColor=E2E8F0" alt="GitHub Followers" />
+  </a>
+</p>
 
 <div align="center">
-  
-  [![My Skills](https://skillicons.dev/icons?i=py,js,html,css,react,docker,aws,pytorch,tensorflow,flask,git,vscode)](https://skillicons.dev)
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/bento-light.svg" />
+    <img alt="Bento Focus Dashboard" src="./assets/bento-dark.svg" width="100%" />
+  </picture>
 </div>
-
----
-
-## Featured Projects
-
-### 🤖 [IIT Madras BS Chat Bot](https://github.com/NiloyMandal/IIT-Madras-BS-Chat-Bot)
-
-AI-powered chatbot serving 500+ IIT Madras students with course information and academic assistance.
-
-### 📊 [Vercel Analytics Endpoint](https://github.com/NiloyMandal/vercel-analytics-endpoint)
-
-Custom analytics solution for tracking and visualizing web application metrics.
-
-### 🏠 [Bangalore House Price Prediction](https://github.com/NiloyMandal/Bangalore_House_Price_Prediction)
-
-Machine learning model to predict real estate prices in Bangalore based on various property features.
-
-### 🏨 [Hotel Booking Cancellation Prediction](https://github.com/NiloyMandal/Hotel-Booking-Cancellation-Prediction)
-
-Predictive model for analyzing and forecasting hotel booking cancellations.
-
-### 🛠️ [Software Engineering Project (Jan 2026)](https://github.com/23f1000358/SE-Project-Jan-2026)
-
-Collaborative software engineering project developed during the Jan 2026 term.
-
----
-
-## GitHub Stats
 
 <div align="center">
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=NiloyMandal&show_icons=true&theme=dark&hide_border=true)](https://github.com/NiloyMandal)
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NiloyMandal&layout=compact&theme=dark&hide_border=true)](https://github.com/NiloyMandal)
-
-[![GitHub Streak](https://streak-stats.demolab.com/?user=NiloyMandal&theme=dark&hide_border=true)](https://github.com/NiloyMandal)
-
+  <img src="./assets/divider.svg" alt="" width="100%" />
 </div>
 
----
+## 🚀 Featured Works — Shipped & Live Web Apps
 
-## Let's Connect
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧪 <a href="https://github.com/NiloyMandal/chem-manager">ChemManager</a> · <a href="https://chem-manager.vercel.app">Live Demo ↗</a></h3>
+      <p>Digital platform for chemistry coaching centers featuring tiered daily assignments (Levels 1–5), attendance &amp; fee management, parent reporting, and interactive 3D visuals.</p>
+      <p><code>Next.js 16</code> <code>TypeScript</code> <code>Three.js</code> <code>Tailwind CSS</code> <code>Framer Motion</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏋️ <a href="https://github.com/NiloyMandal/GymLog">GymLog PWA</a> · <a href="https://gym-log-iota-taupe.vercel.app">Live Demo ↗</a></h3>
+      <p>Mobile-first, offline-first Progressive Web App for logging workouts mid-session and tracking training progress with zero backend and 100% local device privacy.</p>
+      <p><code>React 18</code> <code>Vite</code> <code>PWA</code> <code>JavaScript</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎙️ <a href="https://github.com/NiloyMandal/voice-changer-app">Live Voice Changer</a></h3>
+      <p>Low-latency live voice changer streaming browser audio over WebSockets with AudioWorklet PCM capture, jitter buffering, and overlap-add backend smoothing.</p>
+      <p><code>FastAPI</code> <code>WebSockets</code> <code>React</code> <code>AudioWorklet</code> <code>Python</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💰 <a href="https://github.com/NiloyMandal/expense-management-system">Expense Management System</a></h3>
+      <p>Full-stack personal finance tracker with interactive analytics dashboards, budget monitoring, and structured data export capabilities.</p>
+      <p><code>FastAPI</code> <code>Streamlit</code> <code>Python</code></p>
+    </td>
+  </tr>
+</table>
 
-I'm open to collaborations, freelance work, and interesting tech discussions.
+## 🤖 Featured Works — AI Agents & Production ML
 
-📧 **Email:** niloymandal0@gmail.com
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧠 <a href="https://github.com/NiloyMandal/Quiz_Solver_Agent">Autonomous Quiz Solver Agent</a></h3>
+      <p>Autonomous LangGraph &amp; LangChain agent engineered to solve complex data-analysis quizzes involving web scraping and programmatic reasoning, packaged for Docker &amp; HF Spaces.</p>
+      <p><code>LangGraph</code> <code>LangChain</code> <code>FastAPI</code> <code>Docker</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚙️ <a href="https://github.com/NiloyMandal/tds-project-1">LLM App Builder &amp; Evaluator</a></h3>
+      <p>FastAPI service that generates complete web applications from natural-language prompts via LLMs, pushes repositories to GitHub, and auto-deploys to GitHub Pages.</p>
+      <p><code>FastAPI</code> <code>LLMs</code> <code>GitHub API</code> <code>Docker</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌸 <a href="https://github.com/NiloyMandal/iris-model">ML in Production: Iris Classifier API</a></h3>
+      <p>End-to-end production ML workflow training a scikit-learn RandomForest classifier served through a tested FastAPI <code>/predict</code> endpoint in Docker.</p>
+      <p><code>scikit-learn</code> <code>FastAPI</code> <code>Docker</code> <code>Python</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 <a href="https://github.com/NiloyMandal/IIT-Madras-BS-Chat-Bot">IIT Madras BS Chat Bot</a></h3>
+      <p>AI-powered academic assistant chatbot built to help IIT Madras BS Data Science students navigate coursework and academic queries.</p>
+      <p><code>Python</code> <code>NLP</code> <code>Jupyter</code></p>
+    </td>
+  </tr>
+</table>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/niloy-mondal-6a3b87343/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/NiloyMandal)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:niloymandal0@gmail.com)
+<details>
+  <summary><strong>📓 Data Science &amp; ML Notebooks Archive (4 Projects)</strong></summary>
+  <br />
 
----
+| Project | Focus | Stack |
+| :--- | :--- | :--- |
+| [Cinema-Audience-Forecasting](https://github.com/NiloyMandal/Cinema-Audience-Forecasting) | Forecasting cinema audience attendance with ML modeling | `Jupyter Notebook` `Python` |
+| [Sentiments-of-movie-review](https://github.com/NiloyMandal/Sentiments-of-movie-review) | NLP sentiment classification pipeline on movie reviews | `Jupyter Notebook` `NLP` |
+| [Bangalore_House_Price_Prediction](https://github.com/NiloyMandal/Bangalore_House_Price_Prediction) | Regression model predicting Bangalore real estate prices | `Jupyter Notebook` `scikit-learn` |
+| [Hotel-Booking-Cancellation-Prediction](https://github.com/NiloyMandal/Hotel-Booking-Cancellation-Prediction) | Predictive modeling for forecasting hotel booking cancellations | `Jupyter Notebook` `ML` |
+
+</details>
 
 <div align="center">
-
-![Profile Views](https://komarev.com/ghpvc/?username=NiloyMandal&color=blueviolet&style=flat)
-
-**Thanks for visiting! Feel free to explore my repositories.** ⭐
-
+  <img src="./assets/divider.svg" alt="" width="100%" />
 </div>
+
+## 🧰 Tech Stack Matrix
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+    <img alt="Tech Stack Matrix: AI ML Agents, Frontend Interactive Web, Backend Realtime Cloud" src="./assets/stack-dark.svg" width="100%" />
+  </picture>
+</div>
+
+<div align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</div>
+
+## 📊 GitHub Analytics & Activity
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=NiloyMandal&show_icons=true&theme=tokyonight&bg_color=0B1120&border_color=1E293B&title_color=38BDF8&icon_color=34D399&text_color=E2E8F0&hide_border=false" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=NiloyMandal&show_icons=true&theme=default&bg_color=F8FAFC&border_color=CBD5E1&title_color=0284C7&icon_color=059669&text_color=0F172A&hide_border=false" />
+    <img alt="NiloyMandal GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=NiloyMandal&show_icons=true&theme=tokyonight&bg_color=0B1120&border_color=1E293B&title_color=38BDF8&icon_color=34D399&text_color=E2E8F0&hide_border=false" height="175" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=NiloyMandal&layout=compact&theme=tokyonight&bg_color=0B1120&border_color=1E293B&title_color=38BDF8&text_color=E2E8F0&hide_border=false" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=NiloyMandal&layout=compact&theme=default&bg_color=F8FAFC&border_color=CBD5E1&title_color=0284C7&text_color=0F172A&hide_border=false" />
+    <img alt="NiloyMandal Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NiloyMandal&layout=compact&theme=tokyonight&bg_color=0B1120&border_color=1E293B&title_color=38BDF8&text_color=E2E8F0&hide_border=false" height="175" />
+  </picture>
+</div>
+
+<br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=NiloyMandal&background=0B1120&border=1E293B&ring=38BDF8&fire=34D399&currStreakLabel=38BDF8&sideLabels=E2E8F0&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=NiloyMandal&background=F8FAFC&border=CBD5E1&ring=0284C7&fire=059669&currStreakLabel=0284C7&sideLabels=0F172A&currStreakNum=0F172A&sideNums=0F172A&dates=475569" />
+    <img alt="NiloyMandal GitHub Streak" src="https://streak-stats.demolab.com/?user=NiloyMandal&background=0B1120&border=1E293B&ring=38BDF8&fire=34D399&currStreakLabel=38BDF8&sideLabels=E2E8F0&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8" />
+  </picture>
+</div>
+
+<br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=NiloyMandal&bg_color=0B1120&color=38BDF8&line=818CF8&point=34D399&area=true&area_color=38BDF8&hide_border=false&custom_title=Contribution%20Activity" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=NiloyMandal&bg_color=F8FAFC&color=0284C7&line=4F46E5&point=059669&area=true&area_color=0284C7&hide_border=false&custom_title=Contribution%20Activity" />
+    <img alt="NiloyMandal Contribution Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=NiloyMandal&bg_color=0B1120&color=38BDF8&line=818CF8&point=34D399&area=true&area_color=38BDF8&hide_border=false&custom_title=Contribution%20Activity" width="100%" />
+  </picture>
+</div>
+
+<!--
+  Contribution Snake Animation:
+  Once you push these files to GitHub and run the "Generate Contribution Snake" workflow
+  (Actions -> Generate Contribution Snake -> Run workflow), uncomment the block below!
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NiloyMandal/NiloyMandal/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NiloyMandal/NiloyMandal/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/NiloyMandal/NiloyMandal/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
+</div>
+-->
+
+<div align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</div>
+
+## 🤝 Let's Connect
+
+Open to collaborations, AI/ML engineering roles, freelance full-stack builds, and interesting tech discussions.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/niloy-mondal-6a3b87343/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0B1120?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/NiloyMandal">
+    <img src="https://img.shields.io/badge/GitHub-Follow-0B1120?style=for-the-badge&logo=github&logoColor=E2E8F0" alt="GitHub" />
+  </a>
+  <a href="mailto:niloymandal0@gmail.com">
+    <img src="https://img.shields.io/badge/Email-niloymandal0%40gmail.com-0B1120?style=for-the-badge&logo=gmail&logoColor=F87171" alt="Email" />
+  </a>
+</p>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+    <img alt="Thanks for stopping by — let's build something intelligent." src="./assets/footer-dark.svg" width="100%" />
+  </picture>
+</div>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=NiloyMandal&color=0EA5E9&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
+</p>

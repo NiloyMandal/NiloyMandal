@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 110" width="880" height="110" role="img" aria-label="Thanks for stopping by - NiloyMandal">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.16"/>
+    </linearGradient>
+    <clipPath id="footerClip">
+      <rect x="1" y="1" width="878" height="108" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'Cascadia Code', Menlo, Consolas, monospace; }
+
+    @keyframes waveShiftA {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(-45px); }
+    }
+    @keyframes waveShiftB {
+      0%, 100% { transform: translateX(-40px); }
+      50% { transform: translateX(10px); }
+    }
+    .w-a { animation: waveShiftA 7s ease-in-out infinite; }
+    .w-b { animation: waveShiftB 9s ease-in-out infinite; }
+  </style>
+
+  <rect x="1" y="1" width="878" height="108" rx="14" fill="url(#bgGrad)" stroke="#1E293B" stroke-width="1.3"/>
+
+  <g clip-path="url(#footerClip)">
+    <path class="w-a" d="M-40,78 C120,46 280,104 460,72 C640,40 780,96 960,68 L960,120 L-40,120 Z" fill="url(#wave1)"/>
+    <path class="w-b" d="M-40,88 C140,108 310,56 480,84 C650,112 800,60 960,84 L960,120 L-40,120 Z" fill="url(#wave2)"/>
+  </g>
+
+  <text x="440" y="46" class="sans" font-size="16" font-weight="600" fill="#F1F5F9" text-anchor="middle">Thanks for stopping by — let's build something intelligent.</text>
+  <text x="440" y="72" class="mono" font-size="11.5" fill="#94A3B8" text-anchor="middle" letter-spacing="0.8">NiloyMandal  ·  IIT Madras  ·  Chennai</text>
+</svg>
