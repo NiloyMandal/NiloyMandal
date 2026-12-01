@@ -41,9 +41,9 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧪 <a href="https://github.com/NiloyMandal/chem-manager">ChemManager</a> · <a href="https://chem-manager.vercel.app">Live Demo ↗</a></h3>
-      <p>Digital platform for chemistry coaching centers featuring tiered daily assignments (Levels 1–5), attendance &amp; fee management, parent reporting, and interactive 3D visuals.</p>
-      <p><code>Next.js 16</code> <code>TypeScript</code> <code>Three.js</code> <code>Tailwind CSS</code> <code>Framer Motion</code></p>
+      <h3>🧪 <a href="https://github.com/NiloyMandal/ChemManager">ChemManager</a> · <a href="https://chem-manager.vercel.app/">Live Demo ↗</a></h3>
+      <p>Full-stack platform for chemistry coaching centers featuring tiered daily assignments (Levels 1–5), attendance &amp; fee management, automated parent reports, virtual labs, and interactive 3D molecules.</p>
+      <p><code>Next.js</code> <code>Flask</code> <code>TypeScript</code> <code>Three.js</code> <code>Celery</code> <code>Tailwind CSS</code></p>
     </td>
     <td width="50%" valign="top">
       <h3>🏋️ <a href="https://github.com/NiloyMandal/GymLog">GymLog PWA</a> · <a href="https://gym-log-iota-taupe.vercel.app">Live Demo ↗</a></h3>
